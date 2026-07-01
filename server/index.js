@@ -36,4 +36,13 @@ app.post('/auth/google', async (req, res) => {
   }
 });
 
-app.listen(4000, () => console.log('Server running on http://localhost:4000'));
+
+app.get('/',(req,res)=>{
+   res.send("hello")
+
+})
+
+
+app.listen(4000, () =>{
+ console.log('Server running on http://localhost:4000')
+});
